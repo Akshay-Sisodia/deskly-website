@@ -751,7 +751,7 @@ form.addEventListener('submit', (e) => {
   if (!form.reportValidity()) return;
   const f = new FormData(form);
   const lines = [
-    'Hi Deskly,', '',
+    'Hi Aster,', '',
     `Room: ${f.get('room')}`,
     `Date: ${f.get('date')}`,
     `Start: ${f.get('time')}`,
@@ -764,7 +764,7 @@ form.addEventListener('submit', (e) => {
   const subject = `Room inquiry — ${f.get('room')} — ${f.get('date')} ${f.get('time')}`;
   fine.textContent = 'Opening your email app — send the draft and we\'ll reply within two working hours.';
   fine.dataset.state = 'sent';
-  location.href = `mailto:info@deskly.in?subject=${encodeURIComponent(subject)}`
+  location.href = `mailto:hello@example.com?subject=${encodeURIComponent(subject)}`
     + `&body=${encodeURIComponent(lines.join('\n'))}`;
 });
 

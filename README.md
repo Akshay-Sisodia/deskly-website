@@ -1,6 +1,6 @@
-# Deskly — meeting rooms in Royapettah, Chennai
+# Aster — meeting rooms in Demo Nagar, Chennai
 
-Single-page site for **Deskly India**. A short scroll-driven arrival film over a
+Single-page site for **Aster**. A short scroll-driven arrival film over a
 Three.js set, then a normal document: the two rooms, what's included, rates,
 location, and a booking inquiry.
 
@@ -87,7 +87,7 @@ ship (measured via computed styles, not trend pieces):
 
 - Rooms: Executive 12 @ ₹900/hr · Large Conference 16 @ ₹1,200/hr. Two-hour
   minimum; half day −15%, full day −25%.
-- Booking opens a prefilled `mailto:info@deskly.in` — no fake availability, no
+- Booking opens a prefilled `mailto:hello@example.com` — no fake availability, no
   backend.
 - The hero film owns `#filmRun` (340vh) and nothing else. Past it the canvas
   stops rendering entirely.
@@ -105,4 +105,4 @@ anchors and class names were renamed to match so the markup doesn't lie either.
 
 The following are not on the page because we don't have them: opening hours,
 parking, Wi-Fi speed, catering, and the cancellation policy. `assets/img/` is
-AI-generated placeholder photography — replace with real shots of B7 & B8.
+AI-generated placeholder photography — replace with real shots of the rooms.

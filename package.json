@@ -1,7 +1,7 @@
 {
-  "name": "deskly-cinema",
+  "name": "aster-cinema",
   "private": true,
-  "description": "Scroll-driven cinematic site for Deskly India meeting rooms.",
+  "description": "Scroll-driven cinematic site for Aster meeting rooms.",
   "scripts": {
     "start": "node server.cjs",
     "scan": "npx --yes vibecop@latest scan ."

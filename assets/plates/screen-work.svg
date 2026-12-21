@@ -53,9 +53,9 @@
     <text x="150" y="270" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" letter-spacing="4" fill="#c2a67a">CONFERENCE</text>
   </g>
 
-  <text x="960" y="160" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" letter-spacing="12" fill="#c2a67a">DESKLY</text>
+  <text x="960" y="160" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" letter-spacing="12" fill="#c2a67a">ASTER</text>
   <text x="960" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#f5efe6">Rooms for work that needs quiet.</text>
-  <text x="960" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#ffd9a8">Desks, meeting rooms, and conference space in Royapettah.</text>
+  <text x="960" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#ffd9a8">Desks, meeting rooms, and conference space in Demo Nagar.</text>
 
-  <text x="960" y="980" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" letter-spacing="3" fill="#f5efe6" opacity=".45">Premium meeting rooms  ·  Chennai</text>
+  <text x="960" y="980" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" letter-spacing="3" fill="#f5efe6" opacity=".45">Premium meeting rooms  ï¿½  Chennai</text>
 </svg>

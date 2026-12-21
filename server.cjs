@@ -34,5 +34,5 @@ const server = http.createServer((req, res) => {
 });
 const PORT = Number(process.env.PORT) || 4173;
 server.listen(PORT, () => {
-  process.stdout.write(`Deskly serving at http://localhost:${PORT}\n`);
+  process.stdout.write(`Aster serving at http://localhost:${PORT}\n`);
 });
